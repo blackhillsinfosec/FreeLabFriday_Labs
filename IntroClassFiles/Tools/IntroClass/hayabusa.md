@@ -126,3 +126,7 @@ The possibilities are endless
 Also try finding everything you found in this lab by using [Windows Event Viewer](../tools/WinEventViewer.md)
 
 > Created By Turcu Știolică Alexandru - Black Hills Information Security
+
+<hr>
+
+## Lab Walkthrough with John Strand
