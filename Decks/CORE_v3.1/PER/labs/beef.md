@@ -41,7 +41,7 @@ Identify the preconfigured username and password. You will need these credential
 
 Exit the configuration file by pressing `Ctrl+X`.
 
-> **NOTE**
+>[!NOTE]
 >
 > No changes to the configuration file are required. The Docker image has already been built with the preconfigured credentials.
 
