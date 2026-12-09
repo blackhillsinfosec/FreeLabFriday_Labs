@@ -45,3 +45,6 @@ The first column is the count of “bad” IP addresses in the ASN and the secon
 
 See how quickly the number of “bad” IP addresses drop off?  
 
+<hr>
+
+## Lab Walkthrough with John Strand
