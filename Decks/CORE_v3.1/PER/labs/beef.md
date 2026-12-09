@@ -161,7 +161,7 @@ Switch to the victim tab. The browser will show a permission prompt asking wheth
 
 Back in BeEF under Command History, after a few seconds you will see the result with latitude and longitude coordinates
 
-<img width="1171" height="398" alt="2026-06-17_23-41" src="https://github.com/user-attachments/assets/83cbf6ad-5862-47b6-8ec6-cf172e4ae322" />
+<img width="1099" height="271" alt="img9" src="https://github.com/user-attachments/assets/d6316d63-6bef-419e-a712-b5b72beaf0f4" />
 
 > [!NOTE]
 > In VM environments and remote desktop sessions (such as Guacamole), geolocation will return TIMEOUT because there is no physical GPS or location service available. This is expected. In a real attack scenario against a physical device, this would return actual coordinates
@@ -200,7 +200,7 @@ Set the **Scan IP or Hostname** to `127.0.0.1` with a port range of common ports
 
 After a minute or two, the results will appear in Command History showing which ports responded on the victim's local machine (from the victim's own network perspective)
 
-<img width="953" height="100" alt="img8" src="https://github.com/user-attachments/assets/72f926e4-e397-4016-8eb4-3b2975006a9d" />
+<img width="953" height="74" alt="img8" src="https://github.com/user-attachments/assets/6221067e-9f66-4738-8071-c60a825400f5" />
 
 This is significant because the victim's browser can reach internal addresses that the attacker cannot reach directly from the internet.
 
