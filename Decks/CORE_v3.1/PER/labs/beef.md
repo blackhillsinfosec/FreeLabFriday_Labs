@@ -7,9 +7,9 @@
 
 ---
 
-## Step 1 - Configure credentials
+## Step 1 - Review the BeEF configuration
 
-Open a terminal on your Ubuntu machine
+Open a terminal on your Ubuntu machine and navigate to the BeEF directory.
 
 <img width="48" height="52" alt="image" src="https://github.com/user-attachments/assets/fe596f48-cf89-47ef-b529-4d4f155cd0d5" />
 
@@ -19,21 +19,15 @@ cd ~/BnB/beef
 
 Before starting BeEF for the first time, set your own password in the config file. The default credentials (`beef/beef`) are intentionally blocked on startup.
 
-Open the config file:
+For this lab, we have already configured the credentials and built the Docker image for you.
+
+Open the configuration file:
 
 ```bash
 nano config.yaml
 ```
 
-Find these lines near the top:
-
-```yaml
-credentials:
-  user:   "beef"
-  passwd: "beef"
-```
-
-Change `passwd` to something you will remember, for example:
+Locate the `credentials` section near the top of the file.
 
 ```yaml
 credentials:
@@ -41,25 +35,29 @@ credentials:
   passwd: "BeefLab123!"
 ```
 
+Identify the preconfigured username and password. You will need these credentials later to log in to the BeEF web interface.
+
 <img width="331" height="76" alt="image" src="https://github.com/user-attachments/assets/9c33ba52-4b10-41d9-993e-6a4a6546c4c0" />
 
+Exit the configuration file by pressing `Ctrl+X`.
 
-Save and exit: `Ctrl+O`, `Enter`, `Ctrl+X`.
+> **NOTE**
+>
+> No changes to the configuration file are required. The Docker image has already been built with the preconfigured credentials.
 
 ---
 
 ## Step 2 - Start BeEF
 
 ```bash
-./beef
+sudo docker run -d --rm --name beef \
+  -p 127.0.0.1:3000:3000 \
+  beef
 ```
 
 You will see output similar to:
 
-<img width="742" height="704" alt="image" src="https://github.com/user-attachments/assets/6c2e2dd7-c8fd-4443-a406-4176ab8605fa" />
-
-
-Leave this terminal open. BeEF is now running
+<img width="556" height="81" alt="img1" src="https://github.com/user-attachments/assets/5ea66a06-4fcd-448f-82fd-7f395aa7ad04" />
 
 ---
 
@@ -96,14 +94,11 @@ You do not need to click anything. The moment the page loads, the browser is hoo
 
 Switch back to the BeEF panel tab
 
-
-<img width="1380" height="581" alt="2026-06-17_23-28" src="https://github.com/user-attachments/assets/baebf53c-247e-4050-b49b-c3a64d93942d" />
+<img width="1274" height="471" alt="img2" src="https://github.com/user-attachments/assets/0043d577-f2cc-4756-9ffa-14c706e88086" />
 
 Under **Hooked Browsers -> Online Browsers** you will now see an entry appear. Click on it
 
-
-<img width="242" height="147" alt="2026-06-17_23-29" src="https://github.com/user-attachments/assets/bf53f0f4-f6f5-4fa9-9a35-24d844918550" />
-
+<img width="173" height="83" alt="img3" src="https://github.com/user-attachments/assets/adafa392-310a-4d87-8cc4-b50a2e9cf119" />
 
 ---
 
@@ -111,8 +106,7 @@ Under **Hooked Browsers -> Online Browsers** you will now see an entry appear. C
 
 Click on the hooked browser entry in the left panel. Look at the **Details** tab
 
-<img width="1774" height="779" alt="image" src="https://github.com/user-attachments/assets/527c26bd-9eba-4e2b-a614-e0d1a9205606" />
-
+<img width="1276" height="598" alt="img4" src="https://github.com/user-attachments/assets/0e046f2d-5ede-4f11-8bbe-6ea11d1d9fe3" />
 
 BeEF automatically harvests:
 - Browser name, version, and engine
@@ -131,13 +125,11 @@ This happens with zero interaction from the victim. Simply loading the page is e
 
 Click on the **Commands** tab in the center panel
 
-<img width="920" height="311" alt="2026-06-17_23-31" src="https://github.com/user-attachments/assets/fa72c5e4-1cb8-4e7b-acbe-bb3f4c36c312" />
-
+<img width="655" height="337" alt="img5" src="https://github.com/user-attachments/assets/cecfde67-ddcb-4bb5-a477-4fe6c70fee9a" />
 
 Expand **Browsers -> Hooked Domain -> Create Alert Dialog**
 
 <img width="258" height="532" alt="2026-06-17_23-33" src="https://github.com/user-attachments/assets/be7980b7-26a5-4470-94c1-362765747806" />
-
 
 In the module panel on the right, you will see a text field labelled **Alert Text**. Type:
 
@@ -161,22 +153,18 @@ Expand **Host -> Get Geolocation(API)**
 
 <img width="259" height="509" alt="2026-06-17_23-38" src="https://github.com/user-attachments/assets/2e316a1c-32d3-4066-8553-9e0561e4c3fb" />
 
-
 Click **Execute**
 
 Switch to the victim tab. The browser will show a permission prompt asking whether to share location. Click **Allow**
 
 <img width="699" height="247" alt="2026-06-17_23-38" src="https://github.com/user-attachments/assets/f7a36e9a-cc28-44ea-b422-37c609b2599c" />
 
-
 Back in BeEF under Command History, after a few seconds you will see the result with latitude and longitude coordinates
 
 <img width="1171" height="398" alt="2026-06-17_23-41" src="https://github.com/user-attachments/assets/83cbf6ad-5862-47b6-8ec6-cf172e4ae322" />
 
-
 > [!NOTE]
 > In VM environments and remote desktop sessions (such as Guacamole), geolocation will return TIMEOUT because there is no physical GPS or location service available. This is expected. In a real attack scenario against a physical device, this would return actual coordinates
-
 
 ---
 
@@ -184,8 +172,7 @@ Back in BeEF under Command History, after a few seconds you will see the result 
 
 Expand **Browsers -> Hooked Domain -> Redirect Browser (Standard)**
 
-<img width="255" height="638" alt="2026-06-17_23-44" src="https://github.com/user-attachments/assets/e1c4e67e-d480-4fff-9877-93d005e2d309" />
-
+<img width="173" height="449" alt="img6" src="https://github.com/user-attachments/assets/81648c5b-22f5-47f2-983a-0e07dc164683" />
 
 In the **Redirect URL** field enter:
 
@@ -199,7 +186,6 @@ Watch the victim tab. It will navigate to the BeEF project website automatically
 
 <img width="1917" height="891" alt="image" src="https://github.com/user-attachments/assets/b1442a6c-2595-447b-bb3c-30490056aa94" />
 
-
 ---
 
 ## Step 9 - Run a port scan against the victim's local network
@@ -210,17 +196,23 @@ Expand **Network -> Port Scanner**.
 
 Set the **Scan IP or Hostname** to `127.0.0.1` with a port range of common ports. Leave the defaults and click **Execute**
 
-<img width="1683" height="749" alt="2026-06-18_00-05" src="https://github.com/user-attachments/assets/fb8d10ad-8a5a-47eb-aab5-e3a4d67e3d81" />
-
+<img width="1280" height="563" alt="img7" src="https://github.com/user-attachments/assets/6555c416-bba9-43e0-8b15-2234065d7cd2" />
 
 After a minute or two, the results will appear in Command History showing which ports responded on the victim's local machine (from the victim's own network perspective)
 
-<img width="1483" height="155" alt="image" src="https://github.com/user-attachments/assets/0eb5d946-ee64-48f0-b54c-928ec4992d76" />
-
+<img width="953" height="100" alt="img8" src="https://github.com/user-attachments/assets/72f926e4-e397-4016-8eb4-3b2975006a9d" />
 
 This is significant because the victim's browser can reach internal addresses that the attacker cannot reach directly from the internet.
 
-# Finished?
+## Step 10 - Cleanup
+
+Now that you have completed the lab, close the browser and shut down the Ubuntu VM.
+
+```bash
+sudo docker stop beef
+```
+
+---
 
 [Back to Card's Main Page](/Decks/CORE_v3.1/PER/Malicious_Browser_Plugins.md)
 
