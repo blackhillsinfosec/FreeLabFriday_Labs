@@ -382,6 +382,3 @@ The Wazuh Manager was deployed on a large EC2 instance. If you leave this runnin
 
 ## Conclusion
 In this lab, you successfully deployed an enterprise-grade SIEM/XDR architecture using a cloud-hosted Wazuh Manager on AWS EC2. You learned how to configure File Integrity Monitoring (FIM) to protect sensitive server configurations on a Linux machine, and you simulated a Defense Evasion attack (Log Clearing) on a Windows endpoint. Most importantly, you navigated the Wazuh Dashboard to perform threat hunting, proving that centralized logging is absolutely essential for detecting multi-vector attacks across different operating systems.
-
-# Finished?
-[Back to Card's Main Page](https://github.com/blackhillsinfosec/FreeLabFriday_Labs/blob/main/Decks/CORE_v3.1/DET/Cloud_Event_Log_Analysis.md)
