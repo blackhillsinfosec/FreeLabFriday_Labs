@@ -30,7 +30,7 @@ source venv/bin/activate
 ### Verify the install
 
 ```bash
-python -c "import impacket; print('Impacket version:', getattr(impacket,'__version__','(unknown)'))"
+python -c "from importlib.metadata import version; print('Impacket version:', version('impacket'))"
 ```
 
 Also check that some scripts exist:
