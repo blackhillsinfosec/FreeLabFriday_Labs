@@ -55,6 +55,8 @@ Before we dive in to the actual Lab Exercise, we need an **AWS Free Tier Account
 >[!NOTE] 
 >You will need a *Credit/Debit Card*, Amazon Web Services will withdraw $1 from your account and will hold it for 3-5 days, then return it in order to ensure you are a real person.
 
+>[!IMPORTANT]
+> Perform all AWS configuration and setup steps from within the provided lab VM, rather than your local machine. This ensures that the security group rules are configured using the correct public IPv4 address and helps prevent connectivity issues caused by VPNs or IPv4/IPv6 mismatches.
 ### Environment : Ubuntu VM
 
  - On the **Ubuntu VM**, go to the [AWS Webpage](https://aws.amazon.com) using **Firefox** and log into your **AWS Free Tier Account**. 
