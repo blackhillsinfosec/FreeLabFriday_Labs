@@ -30,7 +30,7 @@ The most common beginner-friendly agent is **Apollo**, which runs on Windows and
  
 ### AWS Account
  
-If you do not have an AWS account yet, complete **[ScoutSuite Lab - Phase 1](/Decks/CORE_v3.1/IC/labs/scoutsuite.md)** before continuing. That section walks you through account creation.
+If you do not have an AWS account yet, complete **[ScoutSuite Lab - Phase 1](/Decks/CORE_v3.1/IC/labs/ScoutSuite/scoutsuite.md)** before continuing. That section walks you through account creation.
  
 ### SSH Key Pair
 
