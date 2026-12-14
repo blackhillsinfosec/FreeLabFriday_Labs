@@ -7,7 +7,7 @@ Your goal is to identify the risky mistake.
 
 ---
 
-## Observation
+### Observation
 
 Inside a configuration file you find:
 
