@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## DNS Query Analysis
 
 A security analyst is reviewing DNS logs from a workstation on the internal network.
