@@ -74,7 +74,7 @@ Security teams usually rely on multiple sources to spot this:
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/http-exfil-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/http-as-exfil/)
 
 ---
 
