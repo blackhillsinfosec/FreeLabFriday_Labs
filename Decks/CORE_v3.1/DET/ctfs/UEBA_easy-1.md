@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Anomalous Login
 
 You are a SOC analyst reviewing login activity for a company employee named **maria.ionescu**.
