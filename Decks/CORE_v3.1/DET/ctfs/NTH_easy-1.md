@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Connection Hunt
 
 You are reviewing basic network flow logs from a small office network.
