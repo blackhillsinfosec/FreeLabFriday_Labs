@@ -115,10 +115,3 @@ Select-String *.txt -Pattern "SECRET-KEY-12345"
 The key is present in the `system-output.txt` file.
 
 <img width="1026" height="83" alt="2026-04-03_17-53" src="https://github.com/user-attachments/assets/5063d0c7-a81d-45ec-a029-56000e115735" />
-
-
----
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PE/Local_Privilege_Escalation.md)
