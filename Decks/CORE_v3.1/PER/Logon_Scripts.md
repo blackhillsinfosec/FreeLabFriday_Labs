@@ -49,7 +49,7 @@ Log review is key here. A script being added or changed in a place it has no rea
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/ls-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/logon-scripts/)
 
 ---
 
