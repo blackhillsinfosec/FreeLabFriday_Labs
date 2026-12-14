@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Finding SPNs
 
 You have access to a Windows domain as a **low-privileged domain user**
