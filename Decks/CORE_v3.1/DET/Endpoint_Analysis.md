@@ -56,7 +56,7 @@ The answers are usually buried in event logs, running process lists, registry ke
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/ea-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/endpoint-analysis/)
 
 ---
 
