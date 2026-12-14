@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Account Enumeration
 
 You are a junior analyst reviewing Kerberos traffic on your internal network. A colleague flagged an unusual spike in `AS-REQ` packets coming from a single workstation over a short period of time.
