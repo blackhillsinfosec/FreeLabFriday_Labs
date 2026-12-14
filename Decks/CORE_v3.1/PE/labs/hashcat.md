@@ -40,9 +40,3 @@ hashcat -a 0 -m 1000 -r/usr/share/hashcat/rules/Incisive-leetspeak.rule sam.txt 
 When this command is complete, it should look like this:
 
 <img width="1333" height="821" alt="image" src="https://github.com/user-attachments/assets/af468a02-3513-4705-ac6d-ceba91684ad2" />
-
----
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PE/Kerberoasting.md)
