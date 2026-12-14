@@ -62,7 +62,7 @@ Detection depends heavily on understanding what “normal” third-party activit
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/tr-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/ctr/)
 
 ---
 
