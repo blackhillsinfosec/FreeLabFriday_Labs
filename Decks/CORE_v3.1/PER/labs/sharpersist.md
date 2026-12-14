@@ -260,10 +260,4 @@ The `LabStartup.lnk` shortcut will be visible. Defenders check this location reg
 Autoruns by Sysinternals is the standard tool used to audit all persistence locations including the Startup folder, Run keys, and Scheduled Tasks in one view.
 
 
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PER/Malicious_Service.md)
-
----
-
 > Created by Turcu-Stiolica Alexandru
