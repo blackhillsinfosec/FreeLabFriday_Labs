@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Swap
 
 You are reviewing a Windows workstation after a suspicious USB device was found plugged into it. A junior analyst ran a quick file integrity check on the system32 folder and flagged the following:
