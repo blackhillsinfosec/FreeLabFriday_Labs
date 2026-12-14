@@ -260,12 +260,4 @@ sudo rm -f /var/log/demo-backup.log
 sudo rm -f /etc/cron.d/demo-backup
 ```
 
----
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PE/Local_Privilege_Escalation.md)
-
----
-
 > Created by Turcu-Stiolica Alexandru
