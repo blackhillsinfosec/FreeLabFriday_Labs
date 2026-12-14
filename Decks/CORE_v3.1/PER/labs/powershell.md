@@ -244,28 +244,3 @@ Lets go through the steps we took to hunt for a malicious process
 3. We saw the connection was made by a **Trusted Windows Process**
 
 4. We dug deeper to see all processes making connections, and confirmed our suspicions that the **process** was used **maliciously**, because `rundll32.exe` should never be making outbound **TCP connections**
-
----
-
-# Finished?
-
-[Back to Malicious Driver's Main Page](/Decks/CORE_v3.1/PER/Malicious_Driver.md)
-
-[Back to Application Shimming's Main Page](/Decks/CORE_v3.1/PER/Application_Shimming.md)
-
-[Back to Malicious Browser Plugins's Main Page](/Decks/CORE_v3.1/PER/Malicious_Browser_Plugins.md)
-
-[Back to Malicious_Firmware's Main Page](/Decks/CORE_v3.1/PER/Malicious_Firmware.md)
-
-
-
-
-
-
-
-
-
-
- 
-
-
