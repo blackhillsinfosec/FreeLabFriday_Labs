@@ -228,10 +228,5 @@ Verifying flash... VERIFIED.
 
 The firmware is restored and verified. This is exactly what incident responders do after detecting a firmware compromise.
 
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PER/Malicious_Firmware.md)
-
----
 
 > Created by Turcu-Stiolica Alexandru
