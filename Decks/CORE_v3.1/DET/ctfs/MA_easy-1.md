@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Process Hunt
 
 You are analyzing a memory image from a Windows workstation flagged by the SIEM.
