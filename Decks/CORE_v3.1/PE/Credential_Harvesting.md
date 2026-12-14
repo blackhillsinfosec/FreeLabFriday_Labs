@@ -62,7 +62,7 @@ The tricky part is that a lot of this activity looks like normal admin behavior 
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/ch-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/ch/)
 
 ---
 
