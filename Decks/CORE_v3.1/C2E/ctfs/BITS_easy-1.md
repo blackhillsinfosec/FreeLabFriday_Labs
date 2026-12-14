@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the BITS Job
 
 You are reviewing commands run on a compromised Windows endpoint. An analyst pulled the following from the command history:
