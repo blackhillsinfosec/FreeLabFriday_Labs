@@ -58,7 +58,7 @@ For a defender, this means less noise and more signal. Instead of chasing hundre
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/ueba-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/ueba-ctf/)
 
 ---
 
