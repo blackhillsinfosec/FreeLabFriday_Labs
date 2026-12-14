@@ -7,28 +7,14 @@ In this lab, we will create **malware**, run it, and use the tools we went throu
 One of the best ways to learn is to actually just dig in and do it.  
 
 
-
-
-
-
 - Open **Ubuntu Shell**
 
 <img width="90" height="104" alt="Screenshot From 2026-02-23 10-28-37" src="https://github.com/user-attachments/assets/ae6d408b-7622-4545-b849-aef3d8fa0cb4" />
-
-
-
-
-
-
-
-
 
 Before going any further, we need to ensure that **Windows Defender** is disabled. To do this, open a Windows **Powershell** by clicking the icon in the taskbar.
 
 
 <img width="74" height="91" alt="Screenshot From 2026-02-07 17-59-15" src="https://github.com/user-attachments/assets/be17e180-e1a4-4b42-b537-9b2931ac0284" />
-
-
 
 ```ps
 Set-MpPreference -DisableRealtimeMonitoring $true
