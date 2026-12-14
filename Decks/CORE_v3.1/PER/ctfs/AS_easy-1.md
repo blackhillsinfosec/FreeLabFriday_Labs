@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Compatibility Entry
 
 During a routine registry review, you notice a new entry under:
