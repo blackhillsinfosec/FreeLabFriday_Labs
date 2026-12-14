@@ -1,7 +1,7 @@
 <img width="300" height="414" alt="BNB_CARDS_v3_34" src="https://github.com/user-attachments/assets/895adb99-5d24-452e-9703-b9cd5508f6e7" />
 
 
-# Security Informations And Event Management (SIEM) Log Analysis
+# Security Information And Event Management (SIEM) Log Analysis
 
 
 **Security Information and Event Management** (**SIEM**) is the process of collecting and analyzing logs from many systems in one place so defenders can spot suspicious activity early.
