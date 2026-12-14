@@ -14,6 +14,6 @@ When you visit `/manager/html`, you get a browser authentication prompt (Basic A
 
 ---
 
-## Goal
+### Goal
 
 Pick the most likely way a red team gets in **first**, before spending time on anything fancy
