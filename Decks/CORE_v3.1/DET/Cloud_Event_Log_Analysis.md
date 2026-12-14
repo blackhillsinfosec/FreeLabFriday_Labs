@@ -68,7 +68,7 @@ The tools listed on this card all help you do one or more of these things.
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/cela-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/cela-ctf/)
 
 ---
 
