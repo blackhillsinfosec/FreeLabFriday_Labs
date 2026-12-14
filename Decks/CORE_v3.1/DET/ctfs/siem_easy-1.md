@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Login Pattern
 
 You are reviewing authentication logs inside a SIEM dashboard after an alert about unusual logins.
