@@ -68,7 +68,7 @@ A single weird DNS query probably won't trigger anything. Defenders look for pat
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/dns-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/dns-c2/)
 
 ---
 
