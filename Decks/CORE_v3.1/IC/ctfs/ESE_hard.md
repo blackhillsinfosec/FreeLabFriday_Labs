@@ -30,6 +30,6 @@ SSH is configured with password auth enabled
 
 ---
 
-## Goal
+### Goal
 
 Choose the best red-team path to go from **external exposure** → **internal access**
