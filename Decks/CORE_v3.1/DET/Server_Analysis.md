@@ -72,7 +72,7 @@ Good analysis is less about guessing and more about building a timeline from evi
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/sa-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/server-analysis/)
 
 ---
 
