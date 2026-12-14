@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Login
 
 You are analyzing cloud audit logs from your company's AWS environment. A security alert fired overnight. You pull the relevant log entry:
