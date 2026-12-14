@@ -467,12 +467,3 @@ cd C:\Users\Administrator\Desktop\Labs\netexec
 ```bash
 .\delete_users.ps1
 ```
-
-
----
-
-# Finished?
-
-[Back to Internal_Password_Spray Main Page](/Decks/CORE_v3.1/PE/Internal_Password_Spray.md)
-
-[Back to Kerberoasting Main Page](/Decks/CORE_v3.1/PE/Kerberoasting.md)
