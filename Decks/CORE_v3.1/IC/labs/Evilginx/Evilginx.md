@@ -469,8 +469,3 @@ Stop the container:
 ```bash
 sudo docker stop evilginx-lab
 ```
-
-
-
-
-[Back to Phishing Main Page](/Decks/CORE_v3.1/IC/Phishing.md)
