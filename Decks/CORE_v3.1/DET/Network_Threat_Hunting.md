@@ -59,7 +59,7 @@ Good hunting combines curiosity, context, and repeatable analysis - not guesswor
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/nth-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/nth-ctf/)
 
 ---
 
