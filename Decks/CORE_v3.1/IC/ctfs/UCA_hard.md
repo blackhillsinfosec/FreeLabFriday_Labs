@@ -6,6 +6,6 @@ Your goal is to identify how full control was achieved
 
 ---
 
-## Observation
+### Observation
 
 Logs show: - **A new admin user was created** - **IAM policies were modified** - **CloudTrail logging was turned off** - **New virtual machines were deployed**
