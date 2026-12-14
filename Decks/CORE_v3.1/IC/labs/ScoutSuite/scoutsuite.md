@@ -239,6 +239,3 @@ To avoid incurring unwanted charges, it is crucial to remove the resources creat
 ## Lab Conclusion: AWS Security Auditing with ScoutSuite
 - The primary value of ScoutSuite lies in its ability to consolidate thousands of complex AWS settings into a single, actionable HTML report. This transforms raw configuration data into a prioritized roadmap for security remediation, allowing administrators to close critical security gaps before they are exploited.
 
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/IC/Unauthorized_Cloud_Access.md)
