@@ -69,7 +69,7 @@ Because legitimate administrators may also use compatibility features, context m
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/as-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/as/)
 
 ---
 
