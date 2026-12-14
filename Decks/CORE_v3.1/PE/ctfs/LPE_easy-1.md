@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Weak File Permissions
 
 You have low-privileged shell access on a Linux server as user `student`
