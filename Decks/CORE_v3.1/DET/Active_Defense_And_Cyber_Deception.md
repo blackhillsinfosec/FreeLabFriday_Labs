@@ -56,7 +56,7 @@ The objective is observation and detection — not retaliation.
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/adcd-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/adcd-ctf/)
 
 ---
 
