@@ -57,7 +57,7 @@ Attackers use a mix of tools to pull this off:
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/mdr-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/malicious-driver/)
 
 ---
 
