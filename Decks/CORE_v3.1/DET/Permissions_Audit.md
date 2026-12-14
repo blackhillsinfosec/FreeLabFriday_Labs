@@ -70,7 +70,7 @@ Cloud environments add a layer of complexity because permissions are often defin
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/pa-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/permissions-audit-ctf/)
 
 ---
 
