@@ -56,7 +56,7 @@ The key thing to understand is that the *behavior* isn't inherently malicious - 
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/bits-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/bits/)
 
 ---
 
