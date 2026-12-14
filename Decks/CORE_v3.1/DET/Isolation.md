@@ -69,7 +69,7 @@ Restoring a system before the root cause is understood is one of the most common
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/iso-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/iso/)
 
 ---
 
