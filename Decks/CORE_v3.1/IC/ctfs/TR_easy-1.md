@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Vendor Login
 
 You are reviewing authentication logs after a partner account triggered an alert.
