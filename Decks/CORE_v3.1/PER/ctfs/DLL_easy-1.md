@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Wrong Place, Right Name
 
 A developer reports that after installing a new application, something feels off. You inspect the application folder and find this:
