@@ -55,7 +55,7 @@ Security teams often rely on SIEM analysis, behavior analytics, and cloud log mo
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/eps-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/eps/)
 
 ---
 
