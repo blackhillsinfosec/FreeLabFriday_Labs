@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Log Triage
 
 Your company's SIEM just fired an alert at 2:14 AM. You pull up the logs and see the following activity on a domain controller:
