@@ -21,6 +21,6 @@ You also notice the server responds differently depending on the URL:
 
 ---
 
-## Goal
+### Goal
 
 Pick the **most likely** initial path to get a foothold **fast** (CTF-style), based on what you see.
