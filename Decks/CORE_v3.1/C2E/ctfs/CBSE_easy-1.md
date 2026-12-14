@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Upload
 
 You are reviewing endpoint logs on a machine that was flagged for unusual behavior.
