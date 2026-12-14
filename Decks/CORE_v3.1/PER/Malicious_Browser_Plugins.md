@@ -65,7 +65,7 @@ The tools listed on this card are used both by attackers and by red teamers simu
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/mbp-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/mbp/)
 
 ---
 
