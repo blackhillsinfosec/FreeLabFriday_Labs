@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Suspicious Driver
 
 A junior analyst is reviewing the list of installed drivers on a Windows endpoint that triggered an alert. The system looks clean at first glance, but one entry stands out:
