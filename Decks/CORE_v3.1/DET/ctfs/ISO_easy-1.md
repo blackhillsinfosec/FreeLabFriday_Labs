@@ -1,4 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
 ## Blocked but Not Gone
 
 You are a SOC analyst responding to an alert. A workstation on the internal network has been flagged for suspicious outbound traffic. Your team has already applied a network-level isolation by disabling its switch port.
