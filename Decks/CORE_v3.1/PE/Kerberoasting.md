@@ -90,7 +90,7 @@ Good detection focuses on **behavior**, not single events.
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/kerberoasting-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/kerberoasting/)
 
 ---
 
