@@ -57,7 +57,7 @@ The goal is to move from individual log lines to a clear story of what happened 
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/fla-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/fla/)
 
 ---
 
