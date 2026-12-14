@@ -60,7 +60,7 @@ A plan does not need to be perfect. It just needs to exist and be practiced.
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/cm-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/crisis-management/)
 
 ---
 
