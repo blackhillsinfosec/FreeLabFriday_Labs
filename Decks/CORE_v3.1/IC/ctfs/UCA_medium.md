@@ -6,7 +6,7 @@ Your goal is to determine how this account can gain higher permissions
 
 ---
 
-## Observation
+### Observation
 
 The account has permission to: `iam:PassRole`
 
