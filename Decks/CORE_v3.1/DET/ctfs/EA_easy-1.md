@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Process Hunt
 
 You are investigating a Windows workstation after a user reported their machine was acting slow. You pull the running process list using osquery and find the following output:
