@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Reading the Map
 
 You are a junior analyst reviewing endpoint logs. A workstation on the network ran the following command:
