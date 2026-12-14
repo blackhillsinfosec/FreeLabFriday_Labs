@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Password Reuse Discovery
 
 You are reviewing authentication logs from a web application after users reported account lockouts.
