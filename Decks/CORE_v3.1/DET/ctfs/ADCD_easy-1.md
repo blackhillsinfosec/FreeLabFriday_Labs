@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## First Interaction with a Decoy
 
 You are reviewing alerts from a deception platform.
