@@ -50,7 +50,7 @@ These patterns are called **TTPs** - Tactics, Techniques, and Procedures. Most e
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/epa-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/espa-ctf/)
 
 ---
 
