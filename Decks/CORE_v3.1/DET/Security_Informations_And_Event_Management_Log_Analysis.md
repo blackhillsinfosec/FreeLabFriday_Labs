@@ -58,7 +58,7 @@ The goal is not only to detect attacks, but to understand the timeline of what h
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/siem-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/siem/)
 
 ---
 
