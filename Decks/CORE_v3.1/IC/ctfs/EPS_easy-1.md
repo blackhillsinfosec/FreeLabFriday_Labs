@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Identifying Spray Behavior
 
 You are reviewing authentication logs from an internet-facing login portal.
