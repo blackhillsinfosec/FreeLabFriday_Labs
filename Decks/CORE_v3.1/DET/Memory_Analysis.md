@@ -59,7 +59,7 @@ Once you have the image, analysis tools parse it against OS profiles to make sen
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/ma-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/det/ctfs/mem-analysis-ctf/)
 
 ---
 
