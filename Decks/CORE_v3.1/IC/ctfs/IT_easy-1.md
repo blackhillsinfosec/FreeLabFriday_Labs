@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious User Activity
 
 A security analyst reviews login events for an employee account.
