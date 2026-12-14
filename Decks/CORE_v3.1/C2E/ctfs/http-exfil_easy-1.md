@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Odd Outbound Traffic
 
 You are reviewing outbound proxy logs from a compromised web server.
