@@ -62,7 +62,7 @@ Detection is hard. That's the whole point of this technique. But it's not imposs
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/he-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/c2e/ctfs/https-as-exfil/)
 
 ---
 
