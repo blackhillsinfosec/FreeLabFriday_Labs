@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Find the Overprivileged Account
 
 You are reviewing Active Directory group memberships after a routine audit request.
