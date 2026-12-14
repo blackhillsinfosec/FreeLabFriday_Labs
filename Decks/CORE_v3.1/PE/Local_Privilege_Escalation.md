@@ -88,7 +88,7 @@ In many cases, LPE is only found **after** a breach investigation starts
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/lpe-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/lpe/)
 
 ---
 
