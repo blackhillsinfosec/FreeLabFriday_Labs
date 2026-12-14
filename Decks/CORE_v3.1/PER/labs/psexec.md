@@ -311,9 +311,3 @@ A defender should correlate:
 ```text
 SMB logon → Admin share access → Service creation → Process execution
 ```
-
----
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/PER/Malicious_Service.md)
