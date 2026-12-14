@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Cloud Login
 
 A SOC analyst notices a successful login to a cloud admin account
