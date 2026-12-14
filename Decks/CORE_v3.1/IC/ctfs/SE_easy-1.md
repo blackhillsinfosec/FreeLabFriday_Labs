@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Email Analysis
 
 A user reports an email that looks like it came from internal IT support.
