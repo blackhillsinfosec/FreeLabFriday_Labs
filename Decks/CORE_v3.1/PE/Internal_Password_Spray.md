@@ -48,7 +48,7 @@ Because spraying is intentionally slow and spread out, traditional brute-force d
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/ips-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/ips/)
 
 ---
 
