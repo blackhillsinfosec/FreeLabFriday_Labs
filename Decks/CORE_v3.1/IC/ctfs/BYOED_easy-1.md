@@ -1,4 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
 
 ## Suspicious BYOD Connection
 
