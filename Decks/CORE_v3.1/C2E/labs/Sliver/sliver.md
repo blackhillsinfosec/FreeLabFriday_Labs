@@ -823,9 +823,3 @@ sessions --kill-all
 beacons --kill-all
 jobs --kill-all
 ```
-
-[Back to HTTP As Exfil Main Page](/Decks/CORE_v3.1/C2E/HTTPS_As_Exfil.md)
-
-[Back to HTTPS As Exfil Page](/Decks/CORE_v3.1/C2E/HTTP_As_Exfil.md)
-
-[Back to Domain Fronting As C2 Main Page](/Decks/CORE_v3.1/C2E/Domain_Fronting_As_C2.md)
