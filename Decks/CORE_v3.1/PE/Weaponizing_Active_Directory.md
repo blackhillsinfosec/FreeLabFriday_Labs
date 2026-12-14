@@ -53,7 +53,7 @@ Because AD attacks rely heavily on querying directory objects and authenticating
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/wad-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/wad/)
 
 ---
 
