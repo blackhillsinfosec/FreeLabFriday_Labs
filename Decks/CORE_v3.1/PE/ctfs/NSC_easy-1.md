@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Rogue Service
 
 You are doing a routine review of services on a Windows workstation after an alert fired. You run `sc query` and get the following output (shortened):
