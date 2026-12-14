@@ -228,16 +228,4 @@ creds
 <img width="1119" height="150" alt="image" src="https://github.com/user-attachments/assets/ee8742d5-45a9-4a3b-a83d-d02ce0c1325a" />
 
 
-
-
-
-
----
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/IC/External_Service_Exploitation.md)
-
----
-
 > Created by Turcu-Stiolica Alexandru
