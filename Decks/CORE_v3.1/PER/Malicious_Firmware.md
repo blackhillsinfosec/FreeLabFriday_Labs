@@ -62,7 +62,7 @@ This technique shows up in nation-state level attacks and advanced persistent th
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/mf-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/malicious-firmware/)
 
 ---
 
