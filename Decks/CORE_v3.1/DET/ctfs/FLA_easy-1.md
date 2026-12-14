@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Connection Hunt
 
 You are reviewing firewall logs after users reported slow network performance.
