@@ -73,7 +73,7 @@ None of these tools "create a user" in a magic way. They just wrap the same oper
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/nua-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/new-user-added/)
 
 ---
 
