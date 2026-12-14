@@ -7,7 +7,7 @@ Your goal is to identify what makes this login suspicious.
 
 ------------------------------------------------------------------------
 
-## Observation
+### Observation
 
 Cloud audit logs show: - User: `admin@corp.local` - Login time:
 `03:17 AM` - Country: `Russia` - MFA: `Not Used`
