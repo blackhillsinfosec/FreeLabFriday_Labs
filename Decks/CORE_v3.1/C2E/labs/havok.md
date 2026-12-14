@@ -400,9 +400,3 @@ You're done! Let's clean up the environment to avoid unnecessary AWS charges and
 ### Conclusion
 In this lab, you successfully built a professional-grade C2 infrastructure. You learned how Red Teams separate their UI from their backend using cloud services like AWS to obscure their origin. You successfully delivered a payload, interacted with a compromised machine via the Havoc dashboard, and exfiltrated data. As a Blue Teamer, you discovered that even with cloud-based obfuscation, endpoint forensics (looking at active processes and network connections) will always reveal the execution of malware. 
 
-<br></br>
-
-# Finished?
-
-[Back to Card's Main Page](/Decks/CORE_v3.1/C2E/Domain_Fronting_As_C2.md)
-
