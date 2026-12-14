@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## The Forgotten Admin Panel
 
 You’re doing external recon for a permitted engagement. A single public IP is in scope.
