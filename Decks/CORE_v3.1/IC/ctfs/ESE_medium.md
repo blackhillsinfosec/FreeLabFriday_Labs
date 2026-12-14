@@ -18,6 +18,6 @@ You search your notes and find two items:
 
 ---
 
-## Goal
+### Goal
 
 Choose the best **responsible** red-team step that still moves you toward an initial foothold quickly
