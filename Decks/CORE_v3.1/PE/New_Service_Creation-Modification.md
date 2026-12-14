@@ -49,7 +49,7 @@ The honest reality: a lot of organizations *have* this logging, but nobody is wa
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/nsc-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/pe/ctfs/nsc/)
 
 ---
 
