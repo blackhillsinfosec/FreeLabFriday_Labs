@@ -60,7 +60,7 @@ In many real cases, the compromise is only discovered after damage has already b
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/cws-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/cws/)
 
 ---
 
