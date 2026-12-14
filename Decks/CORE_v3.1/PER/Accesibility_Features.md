@@ -64,7 +64,7 @@ Detection usually comes down to whether endpoint monitoring is properly configur
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/af-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/accessibility-features/)
 
 ---
 
