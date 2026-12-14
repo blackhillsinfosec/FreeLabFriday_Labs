@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Beacon
 
 A security analyst is reviewing outbound HTTPS traffic from a workstation that was flagged by the firewall.
