@@ -60,7 +60,7 @@ Since the technique hides inside legitimate processes, defenders have to look ca
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/dll-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/per/ctfs/dll/)
 
 ---
 
