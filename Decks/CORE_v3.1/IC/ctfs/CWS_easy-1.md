@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Simple Web Exploit
 
 A small company hosts a login page for internal staff. During testing, you notice that the login form behaves strangely when special characters are used.
