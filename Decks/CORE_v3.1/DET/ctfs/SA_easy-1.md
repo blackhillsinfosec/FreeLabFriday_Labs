@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Unusual Login Pattern
 
 You are reviewing authentication logs from a Linux web server after a security alert.
