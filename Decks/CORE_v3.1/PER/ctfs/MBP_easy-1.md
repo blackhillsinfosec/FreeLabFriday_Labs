@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Extension
 
 A user reports their browser is behaving strangely. You pull a list of installed Chrome extensions from their machine and find the following entry:
