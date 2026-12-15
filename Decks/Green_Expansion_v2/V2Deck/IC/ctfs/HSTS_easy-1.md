@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spotting the Strip
 
 You are analyzing HTTP traffic captured on a public Wi-Fi network. A user visited their bank's website, which is supposed to always use HTTPS.
