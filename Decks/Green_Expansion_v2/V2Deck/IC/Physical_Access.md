@@ -60,17 +60,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Physical access is one of the oldest attack vectors out there, and it still works. A solid lock and a well-trained team will stop most attempts before they start. Understanding how these attacks work is the first step toward building a space that is actually hard to get into.
-
-
-***                                                                 
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/IC/Supply_Chain_Attack.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
