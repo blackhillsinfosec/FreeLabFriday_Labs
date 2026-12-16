@@ -66,7 +66,7 @@ In the case of SUNBURST, it was eventually detected through DNS traffic analysis
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/ic/ctfs/sca-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/ic/ctfs/sca/)
 
 ---
 
