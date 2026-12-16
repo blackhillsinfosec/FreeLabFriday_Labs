@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spotting the Tampered Update
 
 Your company uses an enterprise IT management platform. The security team flagged an alert after the latest update was pushed to all endpoints.
