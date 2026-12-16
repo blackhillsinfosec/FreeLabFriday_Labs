@@ -80,25 +80,12 @@ You will work through four challenges that put these concepts into practice:
 
 Hands-on practice with the tools:
 
-- [NTLMRelayX Lab](labs/ntlmrelayx.md)
-- [NetExec Lab](labs/netexec.md)
-- [Responder Lab](labs/responder.md)
-- [Inveigh Lab](labs/inveigh.md)
+- [NTLMRelayX Lab](https://freelabfridays.com/comingsoon)
+- [NetExec Lab](https://freelabfridays.com/comingsoon)
+- [Responder Lab](https://freelabfridays.com/labs/introclassfiles/tools/introclass/responder/responder/)
+- [Inveigh Lab](https://freelabfridays.com/comingsoon)
 
 ---
 
 SMB abuse works because it exploits trust - trust between machines, trust in name resolution, and trust in authentication protocols that were not designed with modern threats in mind. Understanding how these attacks work is essential for anyone defending a Windows environment.
 
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/PE/Internal_Spearphishing.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
