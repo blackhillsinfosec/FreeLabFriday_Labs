@@ -53,7 +53,7 @@ Prevention matters far more than detection here, because by the time you notice 
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/ic/ctfs/pa-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/ic/ctfs/phys-acc/)
 
 ---
 
