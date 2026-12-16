@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Captured Hash
 
 You are monitoring network traffic on a Windows corporate network. A new machine just joined the network and almost immediately you see the following in your capture:
