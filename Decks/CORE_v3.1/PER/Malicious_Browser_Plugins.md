@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_23" src="https://github.com/user-attachments/assets/31ce9023-f278-45c7-9ba4-4231c460e663" />
-
 # Malicious Browser Plugins
 
 Browser plugins - also called extensions - are small pieces of software that add functionality to your browser. They can do a lot of useful things, like blocking ads or managing passwords. But that same level of access is exactly what makes them dangerous when they are malicious.
