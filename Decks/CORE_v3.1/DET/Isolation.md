@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_41" src="https://github.com/user-attachments/assets/d5b3beac-734b-43ff-b015-98dfc3e274f3" />
-
 # Isolation
 
 When a system gets compromised, the first instinct is to pull the plug. That instinct is right - but the execution matters a lot. Isolation is the act of cutting a compromised system or network segment off from everything else, fast enough to stop the spread, but carefully enough to preserve evidence.
