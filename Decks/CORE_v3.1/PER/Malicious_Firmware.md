@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_25" src="https://github.com/user-attachments/assets/5f304c2b-8a3f-44e4-add1-2c4cfeb38182" />
-
 # Malicious Firmware
 
 Firmware is the low-level software baked into hardware - your BIOS, UEFI, network cards, video cards, and more. It runs before the operating system even loads, which makes it incredibly powerful. And incredibly dangerous when tampered with.
