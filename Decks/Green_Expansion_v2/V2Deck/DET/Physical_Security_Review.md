@@ -1,10 +1,3 @@
-<img width="300" height="414" alt="image (1)" src="https://github.com/user-attachments/assets/cd02f812-8a28-4e11-a809-5e53805609d2" />
-
-
-
-
-
-
 # Physical Security Review
 
 Physical security is what stands between an attacker and the hardware, people, and data inside a building. When people think about hacking, they usually picture someone behind a keyboard. But a lot of real intrusions start with someone walking through the wrong door.
