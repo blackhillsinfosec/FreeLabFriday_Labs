@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_17" src="https://github.com/user-attachments/assets/3dbb6b63-78cc-4955-92bd-522c44833621" />
-
-
 # Local Privilege Escalation (LPE)
 
 **Local Privilege Escalation** happens **after an attacker already has access** to a system, but only as a low-privileged user
