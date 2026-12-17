@@ -1,10 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_04" src="https://github.com/user-attachments/assets/07376541-64a3-465c-8110-a339d5ae8134" />
-
-
-
-
-
-
 # Insider Threat
 
 An **insider threat** happens when someone who already has legitimate access to an organization uses that access in a way they shouldn’t. This can be intentional (data theft, sabotage) or accidental (careless mistakes that create risk).
