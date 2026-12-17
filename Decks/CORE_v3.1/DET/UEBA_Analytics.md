@@ -1,4 +1,4 @@
-# User And Entity Behavior (UEBA) Analytics
+# User And Entity Behavior Analytics (UEBA)
 
 Most security tools work by matching known bad things - a signature, a rule, a hash. UEBA works differently. It watches how people and systems normally behave, and flags when something stops making sense.
 
