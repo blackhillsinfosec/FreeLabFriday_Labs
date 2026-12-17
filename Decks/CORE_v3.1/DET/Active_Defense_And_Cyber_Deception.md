@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_37" src="https://github.com/user-attachments/assets/e129de00-8201-4962-b436-d5f0f9d1bf28" />
-
-
 # Active Defense and Cyber Deception
 
 Active defense and cyber deception focus on **guiding attackers into controlled environments** instead of only trying to block them.  
