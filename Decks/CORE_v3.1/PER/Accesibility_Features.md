@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_26" src="https://github.com/user-attachments/assets/1e154b5f-4055-4563-a254-8f2985fb9d57" />
-
 # Accessibility Features
 
 Operating systems ship with built-in accessibility tools meant to help users with disabilities. Things like Sticky Keys, the On-Screen Keyboard, and Magnifier are there for good reasons. Attackers know this, and they abuse them.
