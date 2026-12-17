@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_31" src="https://github.com/user-attachments/assets/5d223717-7793-4f21-bfd4-7a1921fa75db" />
-
-
 # Cloud-Based Services as Exfil
 
 Once an attacker is inside a network, they need to get the data out. The problem for them is that moving files to some unknown server in another country tends to raise alarms fast. So instead, they use services you already trust - Google Drive, Dropbox, OneDrive, Slack, even Twitter. Traffic going to those domains looks completely normal, which makes it one of the harder exfiltration methods to catch.
