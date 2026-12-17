@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="image (10)" src="https://github.com/user-attachments/assets/158f56b0-bf80-41e0-8176-18a5c3211420" />
-
-
 # Access Token Manipulation
 
 When you log into a system, it does not keep asking for your password on every request. Instead, it gives you a **token** - a small piece of data that says "this person is authenticated." Access token manipulation is what happens when an attacker alters or forges that token to pretend to be someone else, sometimes even an administrator.
