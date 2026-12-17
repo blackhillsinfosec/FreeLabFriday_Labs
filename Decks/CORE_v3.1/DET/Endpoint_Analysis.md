@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_40" src="https://github.com/user-attachments/assets/db2def7e-7b0b-487d-b7fe-4cb495baac98" />
-
 # Endpoint Analysis
 
 An **endpoint** is any device connected to a network - a laptop, a workstation, a server, a phone. When something goes wrong on a network, the endpoint is usually where the story starts or ends. Endpoint analysis is the process of examining those devices to figure out what happened, when, and how.
