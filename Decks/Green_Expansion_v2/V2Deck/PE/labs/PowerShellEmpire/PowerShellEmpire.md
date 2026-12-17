@@ -49,7 +49,7 @@ The first time when you will be trying to open the tool it would take a long tim
 
 `PowerShellEmpire` is using Starkiller Web GUI for running exploits and watching windows host remotely. 
 
->![NOTE]
+>[!NOTE]
 >
 > What is a GUI? -> A `G`raphical `U`ser `I`nterface (GUI) is a visual representation of a program that makes it easier to use.
 
