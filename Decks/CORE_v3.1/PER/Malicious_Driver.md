@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_20" src="https://github.com/user-attachments/assets/e751aea6-bce6-4bd3-82b0-b27b4de949ea" />
-
 # Malicious Driver
 
 A **malicious driver** is a device driver that has been installed or tampered with by an attacker to maintain control over a system - even after it reboots. Because drivers run at the kernel level, they sit deeper in the operating system than most security tools can see.
