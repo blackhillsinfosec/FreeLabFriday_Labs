@@ -1,7 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_13" src="https://github.com/user-attachments/assets/1ffd6909-d0e1-4bf6-a727-1ca036c52a8a" />
-
-
-
 # Broadcast / Multicast Protocol Poisoning
 
 Networks rely on broadcast and multicast protocols to do things like resolve hostnames, find services, and route traffic. The problem is that these protocols were designed for convenience, not security. They trust whoever answers first - and attackers know how to answer first.
