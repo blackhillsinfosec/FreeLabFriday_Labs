@@ -1,7 +1,3 @@
-
-<img width="300" height="414" alt="BNB_CARDS_v3_05" src="https://github.com/user-attachments/assets/fbe35264-6932-44d3-b3e8-969ed6569c07" />
-
-
 # External Password Spray
 
 An **external password spray** is a login attack where attackers try a small set of common passwords against many accounts from outside the organization.  
