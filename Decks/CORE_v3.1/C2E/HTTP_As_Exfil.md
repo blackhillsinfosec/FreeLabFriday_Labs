@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_27" src="https://github.com/user-attachments/assets/07f5b65e-df39-461d-ae73-5c9a081e41a3" />
-
 # HTTP As Exfil
 
 
