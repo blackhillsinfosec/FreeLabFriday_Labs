@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_29" src="https://github.com/user-attachments/assets/b414e450-31bc-47c3-9091-5f3978891ca2" />
-
 # Domain Name System (DNS) As C2
 
 Every device on the internet needs DNS to function. It's the protocol that translates domain names like `google.com` into IP addresses your computer can actually connect to. Because it's so fundamental, most networks allow DNS traffic to pass through firewalls without much scrutiny.
