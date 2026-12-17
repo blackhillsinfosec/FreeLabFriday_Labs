@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_42" src="https://github.com/user-attachments/assets/7a5c6605-1225-4e7b-9842-96a859cb48b1" />
-
 # Crisis Management
 
 When a cybersecurity incident hits, the technical side is only half the battle. The other half is knowing what to do, who does what, and how fast you can contain the damage. That is what crisis management is about.
