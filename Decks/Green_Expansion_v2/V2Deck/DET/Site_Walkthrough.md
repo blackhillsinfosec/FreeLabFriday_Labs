@@ -1,8 +1,3 @@
-<img width="300" height="414" alt="image" src="https://github.com/user-attachments/assets/e9e93055-b8cb-4cba-9e02-d955957800b9" />
-
-
-
-
 # Site Walkthrough
 
 A **site walkthrough** is when the defenders physically go to the location being investigated. They walk through the space, inspect hardware, check logs on-site, and look for anything that does not belong - things that a remote investigation would simply miss.
