@@ -1,10 +1,3 @@
-<img width="300" height="414" alt="image (3)" src="https://github.com/user-attachments/assets/31695e82-c1da-4ae3-a633-c8c055ab5365" />
-
-
-
-
-
-
 # Startup Registry Injection
 
 The Windows Registry is a database that stores low-level settings for the operating system and for applications. Certain registry keys tell Windows what programs to run automatically when the system starts or when a user logs in. Attackers take advantage of this by writing their malicious code into those keys - so every time the machine boots up, the malware runs too, without the user doing anything.
