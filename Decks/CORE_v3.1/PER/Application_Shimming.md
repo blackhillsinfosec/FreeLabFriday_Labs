@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_22" src="https://github.com/user-attachments/assets/20b07626-0ffe-40fc-8f7f-edbefbf45fb6" />
-
-
 # Application Shimming
 
 Application shimming is a Windows technique that was originally created for compatibility. It allows software to run even if it was built for older versions of the operating system.
