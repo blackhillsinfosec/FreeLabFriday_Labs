@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_43" src="https://github.com/user-attachments/assets/3de50706-67c2-4185-9e8d-eb005ac690d6" />
-
 # Memory Analysis
 
 When a system gets compromised, attackers leave traces. Not always on disk - sometimes only in memory. **Memory analysis** (also called memory forensics) is the process of pulling a snapshot of a running system's RAM and digging through it to find what was actually happening at that moment.
