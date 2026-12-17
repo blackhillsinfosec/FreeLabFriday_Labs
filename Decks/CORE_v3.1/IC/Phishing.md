@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_01" src="https://github.com/user-attachments/assets/d4aa48c8-eff6-4b55-b437-b996c859f52c" />
-
 # Phishing
 
 **Phishing** is an attack in which users are duped into divulging login information, opening infected files, or clicking on malicious links. It typically arrives via email, but it can also arrive via social media, chat apps, or SMS.
