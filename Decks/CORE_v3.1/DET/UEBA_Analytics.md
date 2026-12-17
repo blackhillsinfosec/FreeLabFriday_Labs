@@ -1,10 +1,4 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_39" src="https://github.com/user-attachments/assets/6de13976-f05f-4e32-a2fb-c9dbc74810b3" />
-
-
-
-
-# User And Entity Behavious(UEBA) Analytics
-
+# User And Entity Behavior (UEBA) Analytics
 
 Most security tools work by matching known bad things - a signature, a rule, a hash. UEBA works differently. It watches how people and systems normally behave, and flags when something stops making sense.
 
