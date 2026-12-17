@@ -1,7 +1,3 @@
-<img width="300" height="414" alt="image (4)" src="https://github.com/user-attachments/assets/09c398a9-e4b3-4c07-b1d5-b81b5e8f832a" />
-
-
-
 # Service Recovery Hijacking
 
 When a Windows service crashes, the OS does not just sit there - it follows a set of recovery instructions you can configure. Those instructions can tell Windows to restart the service, run a program, or reboot the machine. That recovery behavior is exactly what attackers target here.
