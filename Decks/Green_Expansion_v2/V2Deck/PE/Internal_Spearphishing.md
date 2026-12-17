@@ -1,8 +1,3 @@
-<img width="300" height="414" alt="image (11)" src="https://github.com/user-attachments/assets/8885ff22-d21d-4a71-84ad-b5e9a4452dc1" />
-
-
-
-
 # Internal Spearphishing
 
 Most phishing attacks come from outside - random emails, fake domains, obvious scams. Internal spearphishing is different. Here, the attacker already has a foot in the door. They have compromised at least one account inside the organization, and now they use it to attack everyone else.
