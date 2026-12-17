@@ -1,7 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_35" src="https://github.com/user-attachments/assets/d7a8615c-d2d4-4304-b894-7b9f51d937b0" />
-
-
-
 # Firewall Log Analysis
 
 
