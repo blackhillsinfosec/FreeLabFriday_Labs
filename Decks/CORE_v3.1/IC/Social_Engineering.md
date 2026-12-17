@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_07" src="https://github.com/user-attachments/assets/d51c77c3-60df-4282-bd5c-78fe8f202800" />
-
 # Social Engineering
 
 Social engineering is when an attacker targets **people instead of systems**. Instead of breaking technical defenses directly, they convince someone to help them - often without the victim realizing it.
