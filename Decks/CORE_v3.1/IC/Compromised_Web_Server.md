@@ -1,7 +1,3 @@
-
-
-<img width="300" height="414" alt="BNB_CARDS_v3_02" src="https://github.com/user-attachments/assets/9675acf6-1e8d-480e-a8be-e90ea0c5fddf" />
-
 # Compromised Web Server
 When an attacker gains unauthorized access to a web server, it is deemed **compromised**. This typically occurs as a result of a vulnerability in the server software, the website, or its configuration.
 
