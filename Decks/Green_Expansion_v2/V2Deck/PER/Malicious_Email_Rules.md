@@ -1,7 +1,3 @@
-<img width="300" height="414" alt="image (5)" src="https://github.com/user-attachments/assets/0dda98d6-3519-4d13-84c4-bbabc692167d" />
-
-
-
 # Malicious Email Rules
 
 When an attacker gets into someone's email account, the first thing they usually do is not read the emails. They set up rules.
