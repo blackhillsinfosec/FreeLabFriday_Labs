@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_33" src="https://github.com/user-attachments/assets/5f06566c-d7d1-47c1-b9ae-5694b19c8a6c" />
-
 # Server Analysis
 
 A server is considered **compromised** when someone gains access or control without authorization. This doesn’t always mean the attacker fully owns the machine - sometimes they only have a limited foothold - but even small access can be dangerous if it goes unnoticed.
