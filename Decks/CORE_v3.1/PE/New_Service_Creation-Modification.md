@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_16" src="https://github.com/user-attachments/assets/3564d2ab-1904-448d-86b3-a10840162d50" />
-
 # New Service Creation / Modification
 
 Services are background processes that run on a system - usually starting automatically when the machine boots. They handle things like networking, logging, antivirus, and much more. Because they run quietly in the background with high privileges, they are a prime target for attackers who already have a foothold on a machine.
