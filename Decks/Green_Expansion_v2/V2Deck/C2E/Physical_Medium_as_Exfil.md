@@ -1,9 +1,3 @@
-<img width="300" height="414" alt="image (2)" src="https://github.com/user-attachments/assets/409f7865-2106-4ddc-9f79-0e7d67b12b0d" />
-
-
-
-
-
 # Physical Medium as Exfil
 
 Data exfiltration does not always happen over the internet. Sometimes, the simplest way to steal data is to walk out with it. Physical medium exfiltration is exactly that - using a device you can hold in your hand to copy and carry sensitive data out of a secured environment.
