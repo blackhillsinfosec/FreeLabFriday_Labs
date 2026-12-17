@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_15" src="https://github.com/user-attachments/assets/41914840-6056-4cee-af1d-3296fbd539e2" />
-
-
 # Credential Harvesting
 
 When attackers get into a network, one of the first things they go after is credentials - usernames and passwords. Not because they need one account, but because one account leads to another, and another, until they reach something worth stealing.
