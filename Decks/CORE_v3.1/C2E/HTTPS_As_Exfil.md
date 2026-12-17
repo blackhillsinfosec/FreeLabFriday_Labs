@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_28" src="https://github.com/user-attachments/assets/6b6b647d-5348-421a-a6e4-cd67e23ed87e" />
-
-
 # HTTPS As Exfil
 
 Once an attacker is inside a system, they need to get the data out. The obvious problem: the network is being watched. Firewalls block weird ports. Security tools flag unusual traffic. So attackers don't use weird ports. They use port 443 - the same one your browser uses right now.
