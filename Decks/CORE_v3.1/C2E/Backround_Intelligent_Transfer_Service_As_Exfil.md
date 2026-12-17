@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_30" src="https://github.com/user-attachments/assets/a7a773e1-427f-4e19-a723-1813d79e33d1" />
-
 # Backround Intelligent Transfer Service (BITS) As Exfil
 
 **BITS** is a built-in Windows service that was designed to transfer files in the background - think Windows Update downloads, or software patches silently installing while you work. It throttles bandwidth, survives reboots, and runs quietly without drawing attention.
