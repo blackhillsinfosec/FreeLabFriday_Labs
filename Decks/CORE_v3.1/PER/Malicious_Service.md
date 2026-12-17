@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_18" src="https://github.com/user-attachments/assets/accacbce-fe23-4102-bd41-f6b45727fc13" />
-
 # Malicious Service
 
 A **malicious service** is a system service that an attacker has either created from scratch or modified after gaining access to a machine. The goal is simple: survive reboots and keep access alive without being noticed.
