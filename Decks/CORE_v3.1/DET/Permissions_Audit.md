@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_45" src="https://github.com/user-attachments/assets/51f177f0-5f6d-4013-8533-d81c047b05f2" />
-
 # Permissions Audit
 
 
