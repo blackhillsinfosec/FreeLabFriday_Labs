@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_12" src="https://github.com/user-attachments/assets/343f81ff-7b7c-45ce-b509-c67d85d4ba46" />
-
 # Kerberoasting
 
 Kerberoasting is an **Active Directory attack technique** that targets service accounts  
