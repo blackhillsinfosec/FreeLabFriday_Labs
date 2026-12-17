@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_24" src="https://github.com/user-attachments/assets/98d59914-d0dc-4c92-af11-55879d613244" />
-
 # Logon Scripts
 
 Every time a user logs into a system, the OS can automatically run a set of scripts. These are called **logon scripts**, and they exist for legitimate reasons - pushing software, mapping network drives, setting environment variables. The problem is that attackers know this too.
