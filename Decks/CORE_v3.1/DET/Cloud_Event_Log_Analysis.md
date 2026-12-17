@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_44" src="https://github.com/user-attachments/assets/4265f6f5-a6a9-4e42-bdd9-fd9b0437543f" />
-
 # Cloud Event Log Analysis
 
 Cloud systems generate logs for everything - logins, API calls, file access, configuration changes, network connections. When something goes wrong, those logs are often the only record of what happened.
