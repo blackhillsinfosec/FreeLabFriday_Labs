@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_32" src="https://github.com/user-attachments/assets/d1fa7c20-9dba-4643-8137-bb6b0d004399" />
-
-
 # Domain Fronting as C2
 
 Once an attacker has a foothold inside a network, they need a way to communicate with their tools remotely. That communication channel is called **Command and Control**, or C2. The problem is that firewalls and network monitors are watching for suspicious outbound traffic. So attackers hide their C2 traffic inside connections that look completely normal.
