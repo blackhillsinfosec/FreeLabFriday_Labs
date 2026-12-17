@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_36" src="https://github.com/user-attachments/assets/959dbb55-5ba5-44e6-aa4b-60091370e9b0" />
-
 # Network Threat Hunting
 
 Network threat hunting is the practice of **actively searching network traffic for signs of malicious behavior** instead of waiting for alerts to fire. It focuses on finding patterns that automated systems might miss - unusual communication, suspicious protocols, or data leaving the environment unexpectedly.
