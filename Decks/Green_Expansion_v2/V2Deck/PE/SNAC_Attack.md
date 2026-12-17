@@ -1,9 +1,3 @@
-<img width="300" height="414" alt="image (9)" src="https://github.com/user-attachments/assets/72d5abd0-464e-4a79-87fc-5d4a3a9fa8b7" />
-
-
-
-
-
 # Stale Network Address Configurations (SNAC) Attack
 
 Networks change all the time - servers get decommissioned, IPs get reassigned, services move around. The problem is that the old records pointing to those systems often stick around long after the systems themselves are gone. A **SNAC attack** is what happens when an attacker finds and exploits those leftover references.
