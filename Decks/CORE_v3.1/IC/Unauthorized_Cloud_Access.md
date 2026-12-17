@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_03" src="https://github.com/user-attachments/assets/cfb56f4f-05a8-4854-a780-aa706dc47ed9" />
-
 # Unauthorized Cloud Access
 
 When an **attacker** accesses **SaaS platforms** or **cloud infrastructure** without authorization, it is known as unauthorized cloud access. Cloud servers, storage, identities, and business apps like file sharing and email could all be examples of this.
