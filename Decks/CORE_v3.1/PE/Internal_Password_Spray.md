@@ -1,8 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_11" src="https://github.com/user-attachments/assets/e9c17db4-7c2a-42aa-b8f9-80bb7c8dd0fb" />
-
-
-
-
 # Internal Password Spray
 
 A password spray attack is when an attacker tries a small set of commonly used passwords across a large number of accounts. Instead of hammering one account with hundreds of guesses (which gets locked out fast), they go wide - one or two attempts per account, thousands of accounts.
