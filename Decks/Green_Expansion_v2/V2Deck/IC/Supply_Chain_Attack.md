@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="image (14)" src="https://github.com/user-attachments/assets/5989539e-a190-4506-ae7d-251d25f304e6" />
-
-
 # Supply Chain Attack
 
 A supply chain attack happens when an attacker does not target your systems directly - they go after the software or tools you already trust. Instead of breaking down your front door, they sneak in through a delivery you were expecting.
