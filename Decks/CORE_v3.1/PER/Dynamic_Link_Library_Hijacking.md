@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_19" src="https://github.com/user-attachments/assets/9083916b-0e6a-4841-a337-e1a4f2e3f314" />
-
 # Dynamic Link Library (DLL) Hijacking
 
 A **DLL** (Dynamic Link Library) is a file that contains code and data that multiple programs can use at the same time. Think of it like a shared toolbox - instead of every program carrying its own tools, they all reach into the same box when they need something.
