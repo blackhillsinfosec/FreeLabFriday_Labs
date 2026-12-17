@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="image (8)" src="https://github.com/user-attachments/assets/445efd1f-3a67-4b3d-b388-e9ec8f81a692" />
-
 # Cleartext Passwords in Files
 
 When passwords are stored as plain text inside files on a system - no hashing, no encryption, nothing - they become a free gift to any attacker who manages to get a foothold. Configuration files, scripts, log files, and even documentation often contain credentials that developers or sysadmins left "temporarily" and never cleaned up.
