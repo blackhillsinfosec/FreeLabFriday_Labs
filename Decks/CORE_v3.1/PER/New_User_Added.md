@@ -1,6 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_21" src="https://github.com/user-attachments/assets/a96fede7-b3b1-457b-93f3-2f8860e6b167" />
-
-
 # New User Added
 
 When attackers get into a system, their first concern is staying in. One of the simplest ways to do that is creating a new user account - one they control, one that blends in, and one that survives even if the original breach gets patched or discovered.
