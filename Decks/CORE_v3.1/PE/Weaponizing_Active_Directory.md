@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_14" src="https://github.com/user-attachments/assets/e376e6fb-1d12-48f5-8b73-1ce1d058dbe7" />
-
 # Weaponizing Active Directory
 
 **Active Directory (AD)** is Microsoft's directory service. It's what most corporate networks use to manage users, computers, permissions, and policies in one place. If you've ever logged into a school or work computer and had access to shared drives and printers automatically, that was AD doing its job.
