@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="BNB_CARDS_v3_38" src="https://github.com/user-attachments/assets/8f89e5c8-7aee-4dd4-8e75-22243760a159" />
-
 # Endpoint Security Protection Analysis
 
 An **endpoint** is any device that connects to a network - laptops, workstations, servers, phones. Endpoints are one of the most targeted surfaces in real attacks because they hold files, credentials, and access to internal systems.
