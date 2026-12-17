@@ -1,5 +1,3 @@
-<img width="300" height="414" alt="image (13)" src="https://github.com/user-attachments/assets/6f7074ab-3812-4015-8728-ebe2a07d948c" />
-
 # Physical Access
 
 Physical access attacks happen when an attacker gets into a place they should not be - a server room, an office, a data center, or anywhere they can touch hardware directly. Unlike most cyberattacks, this one does not happen over the internet. The attacker is physically there.
