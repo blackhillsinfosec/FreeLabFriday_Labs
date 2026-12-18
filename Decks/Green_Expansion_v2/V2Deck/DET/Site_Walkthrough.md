@@ -70,17 +70,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 A site walkthrough is not glamorous work. But physical security gaps are real, they are exploited regularly, and they are almost impossible to detect without someone actually showing up and looking around.
-
-
-***                                                                 
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/DET/Physical_Security_Review.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
