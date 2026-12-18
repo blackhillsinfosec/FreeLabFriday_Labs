@@ -55,7 +55,7 @@ Detection often happens **after** the attacker already logged in
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/phish-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/core-v31/ic/ctfs/phish-ctf/)
 
 ---
 
