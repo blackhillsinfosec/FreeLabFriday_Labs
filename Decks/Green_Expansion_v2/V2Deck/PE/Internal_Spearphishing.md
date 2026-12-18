@@ -66,19 +66,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Internal spearphishing is one of the hardest attack types to stop because it weaponizes trust. The best defenses are behavioral - knowing what normal looks like, so you can spot when something is off.
-
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/PE/Access_Token_Manipulation.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/PE/SMB_Abuse.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
