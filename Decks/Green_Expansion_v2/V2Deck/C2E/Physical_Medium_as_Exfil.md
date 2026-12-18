@@ -59,15 +59,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Physical security is not optional. An attacker who can touch your hardware can often skip every digital control you have in place. The best defenses combine strong access policies, endpoint controls, and people who actually notice when something looks off.
-
-
-***                                                                 
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
