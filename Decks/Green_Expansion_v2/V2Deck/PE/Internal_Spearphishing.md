@@ -61,7 +61,7 @@ None of these is a magic solution. A skilled attacker who moves slowly and mimic
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/is-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/is-ctf/)
 
 ---
 
