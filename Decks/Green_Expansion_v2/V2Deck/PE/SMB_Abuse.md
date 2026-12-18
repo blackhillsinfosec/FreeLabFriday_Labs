@@ -68,7 +68,7 @@ Detection is possible, but it requires proper logging and tuning - environments 
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/smb-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/smb-ctf/)
 
 ---
 
