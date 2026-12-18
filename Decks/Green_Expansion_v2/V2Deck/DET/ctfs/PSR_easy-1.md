@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Badge and Entry Basics
 
 A security reviewer is assessing a mid-sized office. During the walkthrough, they notice that the front entrance uses RFID badge readers. They borrow a colleague's badge to test access.
