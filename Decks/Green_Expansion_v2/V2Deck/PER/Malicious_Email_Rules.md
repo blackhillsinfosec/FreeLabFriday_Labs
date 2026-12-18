@@ -48,7 +48,7 @@ This is why detection focuses on behavior and logs, not signatures:
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/per/ctfs/mer-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/per/ctfs/mer-ctf/)
 
 ---
 
