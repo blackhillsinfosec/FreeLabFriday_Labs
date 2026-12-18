@@ -63,8 +63,8 @@ You will work through four challenges that put these concepts into practice:
 
 Hands-on practice with the tools mentioned on the card:
 
-- [Snaffler Lab](labs/snaffler.md)
-- [PowerShellEmpire Lab](labs/powershellempire.md)
+- [Snaffler Lab](https://freelabfridays.com/comingsoon)
+- [PowerShellEmpire Lab](https://freelabfridays.com/comingsoon)
 
 ---
 
