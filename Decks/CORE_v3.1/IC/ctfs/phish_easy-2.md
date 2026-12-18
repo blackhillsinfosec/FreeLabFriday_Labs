@@ -4,7 +4,7 @@ An employee reports an email that looks like it came from Microsoft. The email w
 
 ---
 
-## Observation
+### Observation
 
 Key details from the email:
 
