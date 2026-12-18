@@ -57,7 +57,7 @@ Both detection methods rely on baselining what is normal and flagging what devia
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/per/ctfs/sri-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/per/ctfs/sri-ctf/)
 
 ---
 
