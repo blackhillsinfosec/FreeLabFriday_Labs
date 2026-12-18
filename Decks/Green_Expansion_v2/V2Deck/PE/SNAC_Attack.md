@@ -59,7 +59,7 @@ In many cases, the first sign something is wrong is a credential showing up some
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/snac-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/pe/ctfs/snac-ctf/)
 
 ---
 
