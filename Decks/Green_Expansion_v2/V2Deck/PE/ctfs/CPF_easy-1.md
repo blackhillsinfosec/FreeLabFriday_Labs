@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## File Recon
 
 You have just gained a low-privilege shell on a target Linux machine during a penetration test. You start poking around the filesystem and come across the following file at `/var/www/html/config.php`:
