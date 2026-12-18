@@ -57,19 +57,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Service Recovery Hijacking is a good example of how attackers abuse legitimate OS features rather than breaking them. The functionality is real and useful - the problem is that it can be pointed at anything. Knowing where to look and what normal recovery configurations look like is what separates a defender who catches this from one who does not.
-
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/PER/Startup_Registry_Injection.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/PER/Malicious_Email_Rules.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
