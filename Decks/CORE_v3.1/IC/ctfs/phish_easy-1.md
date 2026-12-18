@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Fake Login Page
 
 You receive an email claiming to be from your company’s IT department. It asks you to log in to fix an urgent security issue.
