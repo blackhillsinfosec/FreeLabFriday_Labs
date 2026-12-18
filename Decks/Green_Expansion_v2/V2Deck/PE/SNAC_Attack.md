@@ -67,24 +67,8 @@ You will work through four challenges that put these concepts into practice:
 
 Hands-on practice with the detection tool from the card:
 
-- [Eavesarp Lab](labs/eavesarp.md)
+- [Eavesarp Lab](https://freelabfridays.com/comingsoon)
 
 ---
 
 Stale configurations are not glamorous, but they are everywhere. A network that never gets properly cleaned up is one that quietly hands attackers a way in - no exploit required.
-
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/PE/Cleartext_Passwords_in_Files.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/PE/Access_Token_Manipulation.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
