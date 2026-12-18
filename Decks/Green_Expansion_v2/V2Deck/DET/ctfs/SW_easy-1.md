@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spotting the Rogue Device
 
 During a site walkthrough, you inspect the server room. Everything looks normal at first glance - until you crouch down and check the back of the main switch. You find a small device plugged into port 14 with no asset tag, no label, and no entry in the hardware inventory.
