@@ -65,7 +65,7 @@ Any of these alone could be nothing. In combination, they usually mean something
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/det/ctfs/sw-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/det/ctfs/sw-ctf/)
 
 ---
 
