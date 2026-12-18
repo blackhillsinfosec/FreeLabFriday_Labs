@@ -53,19 +53,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Malicious email rules are one of the quietest persistence techniques in the attacker playbook. No malware, no alerts, no noise - just a few lines of configuration that let someone watch your inbox indefinitely. Knowing how to detect them is a practical skill that comes up in real incident response, not just on exams.
-
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/PER/Service_Recovery_Hijacking.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/PER/Third-Party_Malware_Injection.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
