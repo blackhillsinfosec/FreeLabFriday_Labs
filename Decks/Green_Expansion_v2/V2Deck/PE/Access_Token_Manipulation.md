@@ -75,9 +75,9 @@ You will work through four challenges that put these concepts into practice:
 
 Hands-on practice with the tools used in real token manipulation attacks:
 
-- [PowerSploit Lab](labs/powersploit.md)
-- [Empire Lab](labs/empire.md)
-- [PoshC2 Lab](labs/poshc2.md)
+- [PowerSploit Lab](https://freelabfridays.com/comingsoon)
+- [Empire Lab](https://freelabfridays.com/comingsoon)
+- [PoshC2 Lab](https://freelabfridays.com/comingsoon)
 
 ---
 
