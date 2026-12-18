@@ -6,7 +6,7 @@ You are asked to review authentication logs.
 
 ---
 
-## Observation
+### Observation
 
 Logs show:
 
