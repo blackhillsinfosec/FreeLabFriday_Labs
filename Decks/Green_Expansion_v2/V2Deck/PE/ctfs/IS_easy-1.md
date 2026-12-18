@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Sender
 
 A user reports receiving a strange email. You pull it up and see the following:
