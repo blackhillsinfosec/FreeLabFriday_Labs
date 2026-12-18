@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Weak JWT Secret
 
 A developer built a login system that issues JWTs to authenticated users. You intercept the following token during testing:
