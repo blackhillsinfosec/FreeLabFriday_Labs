@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Run Key
 
 You are doing a routine check on a Windows workstation after a user reported their antivirus was disabled. You open the registry and browse to:
