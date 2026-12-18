@@ -65,22 +65,8 @@ You will work through four challenges that put these concepts into practice:
 
 Hands-on practice with the tool from the card:
 
-- [reg command Lab](labs/reg-command.md)
+- [reg command Lab](https://freelabfridays.com/comingsoon)
 
 ---
 
 Registry-based persistence is not flashy, but it is effective. Attackers use it precisely because it is quiet, it survives reboots, and it hides in a place most users never look. Understanding how it works is a foundational skill for anyone doing endpoint forensics or incident response.
-
-
-***                                                                 
-<b><i>Want to go back? </br>[Previous Card](/Decks/Green_Expansion_v2/V2Deck/PER/Service_Recovery_Hijacking.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
