@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Spot the Rule
 
 A user calls the help desk saying they never received a password reset email they requested. You log into the admin panel and pull up their mailbox rules.
