@@ -54,7 +54,7 @@ The detection methods on this card target exactly this blind spot:
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/c2e/ctfs/pme-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/c2e/ctfs/pme-ctf/)
 
 ---
 
