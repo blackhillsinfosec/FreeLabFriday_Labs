@@ -4,7 +4,7 @@ A finance employee clicked a link in an email and entered their credentials on a
 
 ---
 
-## Observation
+### Observation
 
 The following events were identified:
 
