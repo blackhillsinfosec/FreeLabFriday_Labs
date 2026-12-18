@@ -1,5 +1,3 @@
-![image](/FilesForLabs/images/blueantisyphon.png)
-
 ## Suspicious Scheduled Task
 
 You are doing a routine review of a Windows workstation that was flagged by endpoint analysis. You run the following command to list scheduled tasks:
