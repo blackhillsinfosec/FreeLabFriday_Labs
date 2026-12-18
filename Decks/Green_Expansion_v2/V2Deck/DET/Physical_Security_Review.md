@@ -66,7 +66,7 @@ A five-dollar tailgate through a badge door can bypass a million dollars of netw
 
 You will work through four challenges that put these concepts into practice:
 
-- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/det/ctfs/psr-ctf-quiz)
+- [Take the Quiz](https://freelabfridays.com/labs/decks/green-expansion-v2/v2deck/det/ctfs/psr-ctf/)
 
 ---
 
