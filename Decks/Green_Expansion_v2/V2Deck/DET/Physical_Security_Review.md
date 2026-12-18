@@ -71,17 +71,3 @@ You will work through four challenges that put these concepts into practice:
 ---
 
 Physical security is not separate from cybersecurity - it is the first layer of it. An attacker who can walk in does not need to hack in.
-
-
-***                                                                 
-<b><i>Continuing the course? </br>[Next Card](/Decks/Green_Expansion_v2/V2Deck/DET/Site_Walkthrough.md)</i></b>
-
-<b><i>Looking for a different Card? </br>[Card Directory](/card_navigation.md)</i></b>
-
-***Finished with the Labs?***
-
-Please be sure to destroy the lab environment!
-
-[Click here for instructions on how to destroy the Lab Environment](/labdestruction.md)
-
----
