@@ -383,7 +383,7 @@ As we can see everything is working.
 
 # Quick Summary
 
-As you can see, PowerSploit is a tremendously powerful tool that can be used in many different situations. I have barely scratched the surface of the real capabilities of this tool. I encourage you to explore it further.
+As you can see, `PowerSploit` is a tremendously powerful tool that can be used in many different situations. I have barely scratched the surface of the real capabilities of this tool. I encourage you to explore it further.
 
 
 # Short quiz
