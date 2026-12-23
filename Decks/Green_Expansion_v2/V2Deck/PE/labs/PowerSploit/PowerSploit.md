@@ -138,8 +138,6 @@ First click `Destroy` button:
 
 Then click `Start` button:
 
-GIVE THE STARTING PHOTO 
-
 
 ## Using the `Set-CriticalProcess`
 
