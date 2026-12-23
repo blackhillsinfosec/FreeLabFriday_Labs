@@ -44,7 +44,7 @@ One of the necessary tasks for gaining further access to a host is scanning its 
 
 >[!IMPORTANT]
 >
-> What is Nmap? -> Nmap is a popular network-scanning tool. It can discover hosts and services, and its Nmap Scripting Engine (NSE) can run scripts for tasks such as discovery and vulnerability checks. Some NSE scripts are intrusive, so use them only when authorized. Nmap also has options for techniques such as decoy scanning. PowerSploit's `Invoke-Portscan` is a simpler port scanner with fewer scanning and reporting options than Nmap.
+> What is `Nmap`? -> `Nmap` is a popular network-scanning tool. It can discover hosts and services, and its `Nmap Scripting Engine` (`NSE`) can run scripts for tasks such as discovery and vulnerability checks. PowerSploit's `Invoke-Portscan` is a simpler port scanner with fewer scanning and reporting options than Nmap.
 
 First we are going to run very simple command.
 
