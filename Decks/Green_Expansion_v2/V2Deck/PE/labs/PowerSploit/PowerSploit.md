@@ -1,6 +1,6 @@
 # PowerSploit
 
-# Windows VM
+# Windows/Linux VM
 
 # What is PowerSploit?
 
