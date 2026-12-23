@@ -68,10 +68,15 @@ The flags that made it possible:
 Those specific ports are:
 
 `21` -> FTP (`F`ile `T`ransfer `P`rotocol)
+
 `22` -> SSH (`S`ecure `Sh`ell)
+
 `23` -> Telnet
+
 `8080` -> Sometimes this port is used for HTTP websites as an alternative for  port `80`
+
 `8000` -> Also an alternative for port `80`
+
 `3389` -> RDP (`R`emote `D`esktop `P`rotocol)
 
 ### Hosts flag
@@ -81,8 +86,11 @@ Those specific ports are:
 ### File output flag
 
 `-oN` -> This makes the output transferred to a file more readable for humans. We also have:
+
 `-oG` -> A line-oriented plain-text format designed for quick filtering with `Unix` tools like `grep`.
+
 `-oX` -> The preferred format for programmatic use.
+
 `-oA` -> A combination of all the formats above.
 
 After the flag, we also provide the path where the file should be saved.
