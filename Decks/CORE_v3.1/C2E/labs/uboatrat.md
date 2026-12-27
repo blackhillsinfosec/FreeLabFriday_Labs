@@ -1,8 +1,10 @@
+# UBoatRAT - BITS Job Abuse and Behavioral Investigation
+
 **Environment:** Windows 11 VM (isolated workstation) + Ubuntu VM (controlled server)
 
 ## Mission briefing
 
-Your SOC isolated a Windows 11 workstation after an unsigned executable, `WinSvcHelper.exe`, was discovered. An analyst ran it once: no window appeared and no visible output was produced. Investigate the suspicious behavior using the Windows workstation and a controlled Ubuntu server.
+Your SOC isolated a Windows 11 workstation after an unsigned executable, `WinSvcHelper.exe`, was discovered. An analyst ran it once on another isolated machine: no window appeared and no visible output was produced. Investigate the suspicious behavior using the Windows workstation and a controlled Ubuntu server.
 
 **Your goal:** identify how the executable stages a misleadingly named file, configures a BITS download and completion callback, retrieves a dead-drop resolver, and sends a fixed XOR-encoded network beacon. Then propose one practical detection.
 
@@ -11,9 +13,28 @@ Your SOC isolated a Windows 11 workstation after an unsigned executable, `WinSvc
 
 ### Architecture
 
-The **Windows VM** is the isolated workstation under SOC investigation. The **Ubuntu VM** emulates external C2 infrastructure using controlled, harmless services. The diagram below describes the way UBoatRAT would communicate with a C2 server from an infected machine (the Windows VM, in this instance) .
+The **Windows VM** is the isolated workstation under SOC investigation. The **Ubuntu VM** emulates external C2 infrastructure using controlled, harmless services. The diagram below shows how the simulator reproduces UBoatRAT-style communication between an infected machine (the Windows VM) and a C2 server.
 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/4d47a66a-e8fd-410e-8f14-a28b83ef4059" />
+```mermaid
+sequenceDiagram
+    box Windows VM
+        participant W as WinSvcHelper.exe
+        participant B as BITS service
+        participant C as runtime\svchost.exe
+    end
+    box Ubuntu VM
+        participant H as HTTP server<br/>TCP 8080
+        participant L as Beacon listener<br/>TCP 9001
+    end
+    W->>B: Create job and register callback<br/>(init.bat, bitsadmin.exe)
+    B->>H: 1. GET /c2/trigger.dat
+    H-->>B: Inert file
+    B->>C: Run callback (--bits-callback)
+    C->>H: 2. GET /resolver/README.md
+    H-->>C: Base64-encoded IP and port
+    C->>L: 3. XOR-encoded beacon
+    Note over C,L: One message, no response
+```
 
 Ubuntu serves only `GET/HEAD /health`, `/c2/trigger.dat`, `/resolver/README.md`, plus a TCP/9001 receiver. No HTTP uploads or command responses are supported.
 
@@ -343,9 +364,13 @@ The repeated `ReadFile` operations show successive reads from the script, while 
 
 ### What Have We Discovered?
 
-We have identified a relationship between the malware and the generated BITS initialization script:
+We have identified a relationship between the simulator and the generated BITS initialization script:
 
-<img width="567" height="481" alt="image" src="https://github.com/user-attachments/assets/fb9c507a-b41e-4d56-877f-9af396d8a5bb" />
+```mermaid
+flowchart LR
+    A[WinSvcHelper.exe] -->|WriteFile| B[runtime\init.bat]
+    B -->|ReadFile| C[cmd.exe]
+```
 
 Procmon provides evidence of the file operations. Combined with the Process Tree and Sysmon process creation events, these findings help reconstruct how the simulator prepares and executes the BITS initialization workflow.
 
@@ -467,7 +492,7 @@ Get-Content .\runtime\init.bat
 
 <img width="1018" height="606" alt="image" src="https://github.com/user-attachments/assets/511429b7-6da0-4a8f-bc06-50809f617756" />
 
-**Important:** The malware generates `init.bat`, and `cmd.exe` executes it. This explains the file operations we previously observed in Procmon.
+**Important:** The simulator generates `init.bat`, and `cmd.exe` executes it. This explains the file operations we previously observed in Procmon.
 
 **Step 3 — Inspect the execution logs**
 
@@ -520,7 +545,19 @@ Get-BitsTransfer -AllUsers | Where-Object DisplayName -EQ 'UBoatLab_Persistence'
 
 <img width="999" height="870" alt="image" src="https://github.com/user-attachments/assets/9403eb35-b83b-447c-bea4-5b453bd167fb" />
 
-**Read the output:** identify the job GUID/name, type (**download**), source and destination, state, owner, and callback command. The important difference is **`TRANSFERRED` versus `/complete`**: a transferred job may still be inspectable; a successfully acknowledged/completed job leaves the active BITS queue. Leaving it uncompleted does **not** guarantee repeated execution or traffic.
+**Read the output:** identify the job GUID/name, type (**download**), state, and owner.
+
+Now display the full job configuration, including its files and notification command:
+
+```powershell
+bitsadmin /info "UBoatLab_Persistence" /verbose
+```
+
+<img width="1768" height="571" alt="image" src="https://github.com/user-attachments/assets/f692ebe2-00f1-423a-b2e9-7065db29aaa5" />
+
+**Read the output:** find the source URL, the local destination, and the `NOTIFICATION COMMAND LINE` field. It should point to `runtime\svchost.exe` with the `--bits-callback` argument.
+
+The important difference is **`TRANSFERRED` versus `/complete`**: a transferred job may still be inspectable; a successfully acknowledged/completed job leaves the active BITS queue. Leaving it uncompleted does **not** guarantee repeated execution or traffic.
 
 Query the BITS Operational log since this session began:
 
@@ -586,7 +623,7 @@ Let's select a **GET** packet :
 
 The packet shows BITS requesting `/c2/trigger.dat` from the Ubuntu server over HTTP. The `User-Agent: Microsoft BITS/7.8` identifies the client, while `Range: bytes=0-1119` indicates that it requests a specific portion of the file rather than necessarily downloading it all at once.
 
-Click Response in frame: 5273 in the packet details to inspect the server's response. The frame number may differ between captures.
+In the packet details, double-click the **Response in frame** link to jump to the server's response. The frame number is different in every capture.
 
 Look for the HTTP status code, such as `200 OK` or `206 Partial Content`, depending on the request.
 
@@ -735,9 +772,8 @@ Decode them using the same XOR key:
 488|UBOATRAT_LAB|BENIGN_BEACON|NO_COMMAND_CHANNEL
 ```
 
-<!-- SCREENSHOT PLACEHOLDER:
-PowerShell showing the decoded XOR beacon.
--->
+<img width="1154" height="164" alt="image" src="https://github.com/user-attachments/assets/0aac3e76-47ca-4c25-a102-180441caf163" />
+
 
 **What have we discovered?**
 
@@ -769,9 +805,7 @@ The command searches for recorded network connections to port `9001` since the l
 - **DestinationIp:** Does it match the decoded resolver address?
 - **DestinationPort:** Is the destination port `9001`?
 
-<!-- SCREENSHOT PLACEHOLDER:
-Sysmon Event ID 3 showing the callback's network connection.
--->
+<img width="1834" height="595" alt="image" src="https://github.com/user-attachments/assets/aa31dda6-fb54-465b-83bb-734c6b292f17" />
 
 Compare the event with the corresponding Wireshark connection.
 
@@ -795,11 +829,12 @@ In the Ubuntu terminal, inspect the beacon log:
 cat ~/BnB/UBoatRAT/logs/beacon.log
 ```
 
-<!-- SCREENSHOT PLACEHOLDER:
-Ubuntu beacon.log showing the validated beacon.
--->
+<img width="1197" height="191" alt="image" src="https://github.com/user-attachments/assets/9e4a205f-af83-426b-a5a8-854cc3ff33d3" />
 
 **Read the output:** Look for the source IP, the decoded message, and the server's validation result.
+
+> [!NOTE]
+> You will also see `Connection closed without data.` before the real beacon. This is `lab_start.ps1` checking that port `9001` is reachable, not the simulator. The real beacon is the 49-byte entry followed by `VALID benign UBoatRAT laboratory beacon received.`
 
 Now inspect the HTTP server log:
 
@@ -807,13 +842,14 @@ Now inspect the HTTP server log:
 cat ~/BnB/UBoatRAT/logs/server.log
 ```
 
-<!-- SCREENSHOT PLACEHOLDER:
-Ubuntu server.log showing the BITS and resolver requests.
--->
+<img width="1834" height="705" alt="image" src="https://github.com/user-attachments/assets/07d324ba-9c99-489e-a98e-d3627f6d0718" />
 
 **Read the output:** Identify the requests for `/c2/trigger.dat` and `/resolver/README.md`.
 
-Compare their order with the BITS events and the Wireshark capture.
+> [!NOTE]
+> `lab_start.ps1` also requested `/health`, `/c2/trigger.dat`, and `/resolver/README.md` to verify the server **before** the simulator ran. To separate the two, display the session start time in PowerShell with `$Session.SessionStartUtc`. The server log also uses UTC: entries before that time belong to the setup checks, and entries after it belong to the simulator. Allow for a small clock difference between the VMs.
+
+Compare the order of the simulator's requests with the BITS events and the Wireshark capture.
 
 The server logs provide an additional perspective, but remember that they are generated by our controlled laboratory infrastructure.
 
@@ -831,9 +867,90 @@ You should now be able to explain the entire workflow, from the initial executab
 
 ---
 
-# Part II - Findings and Cleanup
+# Part II - Short Detection Challenge
 
-## Phase 7 - Produce a Short Investigation Report
+You have already collected the relevant evidence. **Do not execute the simulator again.**
+
+## Phase 7 - Turn Observations into a Detection
+
+The most distinctive step in this chain is `bitsadmin.exe` registering a command to run through BITS. Let's build a detection around it.
+
+### 7.1 Find the Event to Detect
+
+In the same PowerShell session, run:
+
+```powershell
+Get-WinEvent -FilterHashtable @{LogName=$Sysmon;Id=1;StartTime=$SessionStart} | Where-Object Message -Match '/setnotifycmdline' | Format-List TimeCreated,Message
+```
+
+<img width="1834" height="644" alt="image" src="https://github.com/user-attachments/assets/a4680305-3f8f-48ce-acb0-5d5cec38e812" />
+
+**Read the output:** This is the callback registration event from Phase 4.3. Focus on `Image` and `CommandLine`: these are the two fields our rule will use.
+
+### 7.2 Review the Sigma Rule
+
+Sigma is a generic format for describing detections, which can be converted into queries for different SIEM platforms.
+
+```yaml
+title: BITSAdmin Registers a Completion Command
+id: 9cf728d7-1a40-4b8e-a731-d32b67f1c126
+status: experimental
+description: Detects bitsadmin.exe registering a BITS notification command.
+references:
+  - https://attack.mitre.org/techniques/T1197/
+author: UBoatRAT Behavior Lab
+date: 2026-07-21
+tags:
+  - attack.persistence
+  - attack.t1197
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\bitsadmin.exe'
+    CommandLine|contains: '/setnotifycmdline'
+  condition: selection
+fields:
+  - Image
+  - CommandLine
+  - ParentImage
+  - User
+falsepositives:
+  - Legitimate administrative BITS callback workflows
+level: high
+```
+
+**Read the rule:**
+
+- **`logsource`** specifies the required telemetry: Windows process creation events.
+- **`selection`** matches the executable path and the command line. Both conditions must be true.
+- **`condition`** triggers the rule when the selection matches.
+- **`falsepositives`** reminds us that legitimate administration tools can also use BITS notifications.
+
+This rule only covers registration through `bitsadmin.exe`. A program that configures BITS directly through its API would not trigger it.
+
+### 7.3 Strengthen the Detection
+
+A single match is a starting point for investigation, not proof of malicious activity.
+
+**Investigation question:** Which two additional events from this laboratory would you correlate with the Sigma match to increase confidence? Explain the reason for each.
+
+<details>
+<summary>Show a possible answer</summary>
+
+1. **Sysmon Event ID 1:** `svchost.exe` starting from outside `C:\Windows\`, with the BITS service as its parent. This shows that the registered callback was actually executed and that the file is masquerading as a Windows component.
+2. **Sysmon Event ID 3:** the same executable connecting to TCP port `9001`. This links the callback to unusual outbound network activity.
+
+Together, these events show the sequence of registration, execution, and network communication, which is much stronger than any single event.
+
+</details>
+
+---
+
+# Part III - Findings and Cleanup
+
+## Phase 8 - Produce a Short Investigation Report
 
 You have completed the investigation.
 
@@ -850,6 +967,7 @@ Summarize your findings using **observed evidence** from the tools used througho
 | Dead-drop resolver | Wireshark HTTP stream and decoded Base64 |
 | XOR beacon | TCP/9001 capture and decoded payload |
 | Server-side activity | Ubuntu HTTP and beacon logs |
+| Proposed detection | Sigma rule for `bitsadmin.exe /setnotifycmdline` |
 
 **Conclusion:** The simulator creates a BITS download job, registers a notification callback, and launches a renamed copy of itself through the BITS service. The callback retrieves an encoded endpoint and sends a single benign XOR-encoded beacon.
 
